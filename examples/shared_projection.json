@@ -1,0 +1,15 @@
+{
+  "format": "sharing-v1",
+  "left_dim": 8,
+  "right_dim": 6,
+  "hidden": 64,
+  "embedding": 32,
+  "owner": "coordinator",
+  "groups": [
+    {
+      "id": "shared_proj",
+      "members": ["left_w2", "right_w2"],
+      "shape": [64, 32]
+    }
+  ]
+}
